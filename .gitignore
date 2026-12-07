@@ -1,9 +1,12 @@
 **/data/*
 !**/data/.gitkeep
-*.joblib
-*.pkl
 *.csv
 *.parquet
+*.xlsx
+*.zip
+*.pkl
+*.joblib
+*.pickle
 .env
 .venv/
 __pycache__/
