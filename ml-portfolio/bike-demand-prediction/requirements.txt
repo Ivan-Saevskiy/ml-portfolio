@@ -1,0 +1,10 @@
+pandas>=2.2,<3
+numpy>=1.26,<2
+scikit-learn>=1.6,<1.7
+matplotlib
+seaborn
+jupyterlab
+phik
+joblib
+optuna
+plotly
